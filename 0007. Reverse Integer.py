@@ -6,10 +6,10 @@ class Solution(object):
         """
         sign = -1 if x < 0 else 1
         output, num = 0, abs(x)
-        maxLim = ((2**31) - 1)//10  # x is bigger than maxLim, x*10 would exceed the restrictions
+        maxLim = ((2**31) - 1)//10  # if x(int) is bigger than maxLim, x*10 would exceed the restrictions
 
         while num:
-             # num = num//10, remainder = num%10 
+             # num = num//10  remainder = num%10 
             num, remainder = divmod(num, 10)
 
             # checks if output would exceed limit before multiplying
