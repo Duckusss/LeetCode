@@ -23,6 +23,8 @@ class Solution(object):
         dist = abs(output - target)
         i, n = 0, len(nums)
         while i < n:
+            if 3 * nums[i] > target + dist:
+                break
             left, right = i+1, n-1
             T = target - nums[i]
             while left < right:
@@ -40,4 +42,3 @@ class Solution(object):
                 i += 1
             i += 1
         return output
-        
